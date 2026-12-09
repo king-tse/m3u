@@ -38,45 +38,53 @@ https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 #EXTINF:-1 tvg-id="RT France" tvg-name="RT France" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png" group-title="NEWS",RT France
 https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV1.webp" group-title="央视",CCTV1
-https://iptv.yang-1989.xyz/cn/kt5en6.m3u8
+https://iptv.yang-1989.xyz/radio/pqt88w.m3u8
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV1.webp" group-title="央视",CCTV1
+https://iptv.yang-1989.xyz/radio/263hcs.m3u8
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV2.webp" group-title="央视",CCTV2
-https://iptv.yang-1989.xyz/cn/jemuhq.m3u8
+https://iptv.yang-1989.xyz/cn/rnvcud.m3u8
 #EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV3.webp" group-title="央视",CCTV3
-https://iptv.yang-1989.xyz/cn/hvyrsc.m3u8
+https://iptv.yang-1989.xyz/radio/hjh9cn.m3u8
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV3.webp" group-title="央视",CCTV3
+https://iptv.yang-1989.xyz/cn/9daf7w.m3u8
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV4.webp" group-title="央视",CCTV4
-https://iptv.yang-1989.xyz/cn/9unfs8.m3u8
+https://iptv.yang-1989.xyz/radio/s4nr4t.m3u8
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV4.webp" group-title="央视",CCTV4
+https://iptv.yang-1989.xyz/cn/ysnymb.m3u8
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV5.webp" group-title="央视",CCTV5
-https://iptv.yang-1989.xyz/cn/fbuttj.m3u8
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV5%2B.webp" group-title="央视",CCTV5
-https://iptv.yang-1989.xyz/cn/uhauz9.m3u8
+https://iptv.yang-1989.xyz/radio/dcxeuf.m3u8
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV5.webp" group-title="央视",CCTV5
+https://iptv.yang-1989.xyz/cn/rd8hm7.m3u8
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV5.webp" group-title="央视",CCTV5+
-https://iptv.yang-1989.xyz/cn/fbuttj.m3u8
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV5%2B.webp" group-title="央视",CCTV5+
-https://iptv.yang-1989.xyz/cn/uhauz9.m3u8
+https://iptv.yang-1989.xyz/radio/dcxeuf.m3u8
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV5.webp" group-title="央视",CCTV5+
+https://iptv.yang-1989.xyz/cn/rd8hm7.m3u8
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV6.webp" group-title="央视",CCTV6
-https://iptv.yang-1989.xyz/cn/gcyvy4.m3u8
+https://iptv.yang-1989.xyz/cn/xhmp8z.m3u8
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV7.webp" group-title="央视",CCTV7
-https://iptv.yang-1989.xyz/cn/n2az5m.m3u8
+https://iptv.yang-1989.xyz/cn/zw8fwj.m3u8
 #EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV8.webp" group-title="央视",CCTV8
-https://iptv.yang-1989.xyz/cn/5wzwe7.m3u8
+https://iptv.yang-1989.xyz/cn/j3casj.m3u8
 #EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV9.webp" group-title="央视",CCTV9
-https://iptv.yang-1989.xyz/cn/kesfsg.m3u8
+https://iptv.yang-1989.xyz/cn/9wajnc.m3u8
 #EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV10.webp" group-title="央视",CCTV10
-https://iptv.yang-1989.xyz/cn/9r477y.m3u8
+https://iptv.yang-1989.xyz/cn/9x53v4.m3u8
 #EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV11.webp" group-title="央视",CCTV11
-https://iptv.yang-1989.xyz/cn/v7qvq7.m3u8
+https://iptv.yang-1989.xyz/cn/q7s3jj.m3u8
 #EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV12.webp" group-title="央视",CCTV12
-https://iptv.yang-1989.xyz/cn/p8szze.m3u8
+https://iptv.yang-1989.xyz/cn/envehr.m3u8
 #EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV13.webp" group-title="央视",CCTV13
-https://iptv.yang-1989.xyz/cn/ptebe2.m3u8
+https://iptv.yang-1989.xyz/radio/hcf6qv.m3u8
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV13.webp" group-title="央视",CCTV13
+https://iptv.yang-1989.xyz/cn/zpynk2.m3u8
 #EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV14.webp" group-title="央视",CCTV14
-https://iptv.yang-1989.xyz/cn/say5zv.m3u8
+https://iptv.yang-1989.xyz/cn/83v9e4.m3u8
 #EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV15.webp" group-title="央视",CCTV15
-https://iptv.yang-1989.xyz/cn/xecwxq.m3u8
+https://iptv.yang-1989.xyz/cn/zqpc9b.m3u8
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV16.webp" group-title="央视",CCTV16
-https://iptv.yang-1989.xyz/cn/t4s5vw.m3u8
+https://iptv.yang-1989.xyz/cn/dyvjc5.m3u8
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV17.webp" group-title="央视",CCTV17
-https://iptv.yang-1989.xyz/cn/feqhun.m3u8
+https://iptv.yang-1989.xyz/cn/5as3vt.m3u8
 #EXTINF:-1 tvg-id="MTV Biggest Pop" tvg-name="MTV Biggest Pop" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" group-title="Music",MTV Biggest Pop
 https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
 #EXTINF:-1 tvg-id="Stingray DJAZZ" tvg-name="Stingray DJAZZ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Stingray_Djazz.png/960px-Stingray_Djazz.png" group-title="Music",Stingray DJAZZ
