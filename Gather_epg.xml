@@ -927,8 +927,8 @@
     <date>2026-12-17</date>
   </programme>
   <programme channel="Al Jazeera English HD" start="20261217210000 +0000" stop="20261217220000 +0000">
-    <title lang="zh">NEWSHOUR: The World Now</title>
-    <desc>A fast-paced, live global news show capturing the latest developments as they unfold.</desc>
+    <title lang="zh">Newshour</title>
+    <desc>Latest news and in-depth analysis from around the world.</desc>
     <date>2026-12-17</date>
   </programme>
   <programme channel="Al Jazeera English HD" start="20261217220000 +0000" stop="20261217223000 +0000">
@@ -942,8 +942,8 @@
     <date>2026-12-17</date>
   </programme>
   <programme channel="Al Jazeera English HD" start="20261217230000 +0000" stop="20261218000000 +0000">
-    <title lang="zh">NEWSHOUR: The Wider Story</title>
-    <desc>A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.</desc>
+    <title lang="zh">Newshour</title>
+    <desc>Latest news and in-depth analysis from around the world.</desc>
     <date>2026-12-17</date>
   </programme>
   <programme channel="Al Jazeera English HD" start="20261218000000 +0000" stop="20261218003000 +0000">
@@ -957,8 +957,8 @@
     <date>2026-12-18</date>
   </programme>
   <programme channel="Al Jazeera English HD" start="20261218010000 +0000" stop="20261218013000 +0000">
-    <title lang="zh">NEWS 30min: Lives in Focus</title>
-    <desc>A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.</desc>
+    <title lang="zh">News Live</title>
+    <desc>Up-to-date news and analysis from around the world.</desc>
     <date>2026-12-18</date>
   </programme>
   <programme channel="Al Jazeera English HD" start="20261218013000 +0000" stop="20261218020000 +0000">
@@ -982,8 +982,8 @@
     <date>2026-12-18</date>
   </programme>
   <programme channel="Al Jazeera English HD" start="20261218040000 +0000" stop="20261218050000 +0000">
-    <title lang="zh">A Very British Way of Torture</title>
-    <desc>The shocking story of how Britain secretly used torture in its war against the Kenyan anti-colonialist Mau Mau movement in the 1950s.</desc>
+    <title lang="zh">Al Jazeera Investigates</title>
+    <desc>Myanmar - Bloodshed On The Border: Al Jazeera exposes atrocities committed against the Rohingya ethnic minority group during Myanmar's civil war.</desc>
     <date>2026-12-18</date>
   </programme>
   <programme channel="Al Jazeera English HD" start="20261218050000 +0000" stop="20261218060000 +0000">
@@ -998,7 +998,7 @@
   </programme>
   <programme channel="Al Jazeera English HD" start="20261218063000 +0000" stop="20261218070000 +0000">
     <title lang="zh">101 East</title>
-    <desc>14122026: 101 East reports on the people and events shaping the Asia Pacific region. .</desc>
+    <desc>India's Food Safety Crisis: Every day, more than one billion Indians eat food that could be making them sick. 101 East investigates India's food safety crisis.</desc>
     <date>2026-12-18</date>
   </programme>
   <programme channel="Al Jazeera English HD" start="20261218070000 +0000" stop="20261218073000 +0000">
@@ -1107,8 +1107,8 @@
     <date>2026-12-18</date>
   </programme>
   <programme channel="Al Jazeera English HD" start="20261218200000 +0000" stop="20261218210000 +0000">
-    <title lang="zh">A Very British Way of Torture</title>
-    <desc>The shocking story of how Britain secretly used torture in its war against the Kenyan anti-colonialist Mau Mau movement in the 1950s.</desc>
+    <title lang="zh">Al Jazeera Investigates</title>
+    <desc>Myanmar - Bloodshed On The Border: Al Jazeera exposes atrocities committed against the Rohingya ethnic minority group during Myanmar's civil war.</desc>
     <date>2026-12-18</date>
   </programme>
   <programme channel="Al Jazeera English HD" start="20261218210000 +0000" stop="20261218220000 +0000">
@@ -1212,7 +1212,7 @@
   </programme>
   <programme channel="BBC News" start="20261217063000 +0000" stop="20261217070000 +0000">
     <title lang="zh">Newsnight</title>
-    <desc>Insights and global interviews on the news stories of the day. With Victoria Derbyshire. [S] [HD]</desc>
+    <desc>Will the decision on the BBC's funding end the debate or backfire on the PM and the BBC? [S] [HD]</desc>
     <date>2026-12-17</date>
   </programme>
   <programme channel="BBC News" start="20261217070000 +0000" stop="20261217080000 +0000">
@@ -1361,8 +1361,8 @@
     <date>2026-12-17</date>
   </programme>
   <programme channel="BBC News" start="20261217200000 +0000" stop="20261217203000 +0000">
-    <title lang="zh">BBC News Now</title>
-    <desc>All the big stories, live as they happen, presented by Lucy Hockings. [S] [HD]</desc>
+    <title lang="zh">BBC News</title>
+    <desc>The latest news from the BBC. [S] [HD]</desc>
     <date>2026-12-17</date>
   </programme>
   <programme channel="BBC News" start="20261217203000 +0000" stop="20261217210000 +0000">
@@ -1381,8 +1381,8 @@
     <date>2026-12-17</date>
   </programme>
   <programme channel="BBC News" start="20261217223000 +0000" stop="20261217224500 +0000">
-    <title lang="zh">Business Today - NYSE Opening Bell</title>
-    <desc>Bringing the latest business news and up-to-date informed analysis from New York and around the world. [S] [HD]</desc>
+    <title lang="zh">BBC News Now</title>
+    <desc>All the big stories, live as they happen, presented by Lucy Hockings. [S] [HD]</desc>
     <date>2026-12-17</date>
   </programme>
   <programme channel="BBC News" start="20261217224500 +0000" stop="20261217230000 +0000">
@@ -1471,8 +1471,8 @@
     <date>2026-12-18</date>
   </programme>
   <programme channel="BBC News" start="20261218063000 +0000" stop="20261218070000 +0000">
-    <title lang="zh">Newsnight</title>
-    <desc>Insights and global interviews on the crucial news stories of the day. With Nick Watt. [S] [HD]</desc>
+    <title lang="zh">BBC News</title>
+    <desc>The latest news from the BBC. [S] [HD]</desc>
     <date>2026-12-18</date>
   </programme>
   <programme channel="BBC News" start="20261218070000 +0000" stop="20261218080000 +0000">
@@ -1486,8 +1486,8 @@
     <date>2026-12-18</date>
   </programme>
   <programme channel="BBC News" start="20261218083000 +0000" stop="20261218090000 +0000">
-    <title lang="zh">Newscast</title>
-    <desc>Lighthearted discussion of the day's news. [S] [HD]</desc>
+    <title lang="zh">John Simpson - 60 Years at the BBC</title>
+    <desc>John Simpson looks back at his extraordinary 60-year career at the BBC - reporting on the biggest global news stories of our times. [S] [HD]</desc>
     <date>2026-12-18</date>
   </programme>
   <programme channel="BBC News" start="20261218090000 +0000" stop="20261218093000 +0000">
@@ -1496,8 +1496,8 @@
     <date>2026-12-18</date>
   </programme>
   <programme channel="BBC News" start="20261218093000 +0000" stop="20261218100000 +0000">
-    <title lang="zh">The Interface</title>
-    <desc>The Interface dives into the stories, trends, apps, gadgets, algorithms and internet obsessions shaping how we live, work, think and connect. [S] [HD]</desc>
+    <title lang="zh">The Interface: Your Gadgets Are Listening</title>
+    <desc>Now What?. Thomas Germain and Jessica Maddox wear gadgets that record everything. It gets awkward. [S] [HD]</desc>
     <date>2026-12-18</date>
   </programme>
   <programme channel="BBC News" start="20261218100000 +0000" stop="20261218103000 +0000">
@@ -1665,10 +1665,6 @@
     <desc>Matthew Amroliwala presents all the latest global and UK news, live from London. [S] [HD]</desc>
     <date>2026-12-19</date>
   </programme>
-<channel id="Bloomberg Originals">
-    <display-name lang="Taiwan">Bloomberg Originals</display-name>
-    <icon src="https://epg.pw/media/images/epg/2025/09/19/20250919172648500158_34.png" />
-  </channel>
 <channel id="Bloomberg TV Asia">
     <display-name lang="Taiwan">Bloomberg TV Asia</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/12/20240612110916647263_66.png" />
@@ -3088,6 +3084,11 @@
     <desc>(US TX: 14 Dec 2026).</desc>
     <date>2026-12-18</date>
   </programme>
+  <programme channel="CNBC" start="20261219000000 +0000" stop="20261220000000 +0000">
+    <title lang="zh">Late Night with Seth Meyers</title>
+    <desc>(US TX: 15 Dec 2026).</desc>
+    <date>2026-12-19</date>
+  </programme>
 <channel id="CNN Prima News">
     <display-name lang="United Kingdom of Great Britain and Northern Ireland">CNN Prima News</display-name>
     <icon src="" />
@@ -3386,6 +3387,11 @@
     <title lang="zh">The Brief with Jim Sciutto</title>
     <desc>Friday, December 18, 2026 6pm ET.</desc>
     <date>2026-12-18</date>
+  </programme>
+  <programme channel="CNN Prima News" start="20261219000000 +0000" stop="20261220000000 +0000">
+    <title lang="zh">Erin Burnett OutFront</title>
+    <desc>Friday, December 18, 2026 7PM. Erin Burnett stays ahead of the headlines, delivering a show that's in-depth and informative.</desc>
+    <date>2026-12-19</date>
   </programme>
 <channel id="LiveNOW from FOX">
     <display-name lang="Singapore">LiveNOW from FOX</display-name>
@@ -12441,10 +12447,170 @@
     <desc />
     <date>2026-12-17</date>
   </programme>
-  <programme channel="北京卫视" start="20261217151100 +0000" stop="20261218000000 +0000">
+  <programme channel="北京卫视" start="20261217151100 +0000" stop="20261217153700 +0000">
     <title lang="zh">红星剧场:伟大的长征</title>
     <desc />
     <date>2026-12-17</date>
+  </programme>
+  <programme channel="北京卫视" start="20261217153700 +0000" stop="20261217162400 +0000">
+    <title lang="zh">伟大的长征(22)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="北京卫视" start="20261217162400 +0000" stop="20261217171200 +0000">
+    <title lang="zh">红星剧场:伟大的长征</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="北京卫视" start="20261217171200 +0000" stop="20261217173900 +0000">
+    <title lang="zh">我为群众办实事</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="北京卫视" start="20261217173900 +0000" stop="20261217182800 +0000">
+    <title lang="zh">山河岁月</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="北京卫视" start="20261217182800 +0000" stop="20261217191000 +0000">
+    <title lang="zh">我是大医生(重播)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="北京卫视" start="20261217191000 +0000" stop="20261217195300 +0000">
+    <title lang="zh">好梦剧场:今生有你</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="北京卫视" start="20261217195300 +0000" stop="20261217203600 +0000">
+    <title lang="zh">好梦剧场:今生有你</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="北京卫视" start="20261217203600 +0000" stop="20261217210000 +0000">
+    <title lang="zh">好梦剧场:今生有你</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="北京卫视" start="20261217210000 +0000" stop="20261217220100 +0000">
+    <title lang="zh">养生堂(重播)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="北京卫视" start="20261217220100 +0000" stop="20261217222500 +0000">
+    <title lang="zh">法治进行时</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="北京卫视" start="20261217222500 +0000" stop="20261217225500 +0000">
+    <title lang="zh">养生堂精编版(重播)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="北京卫视" start="20261217225500 +0000" stop="20261217230000 +0000">
+    <title lang="zh">早间气象服务</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="北京卫视" start="20261217230000 +0000" stop="20261218000000 +0000">
+    <title lang="zh">北京您早</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218010500 +0000" stop="20261218014800 +0000">
+    <title lang="zh">上午剧场:康熙王朝</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218014800 +0000" stop="20261218023800 +0000">
+    <title lang="zh">上午剧场:康熙王朝</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218023800 +0000" stop="20261218040000 +0000">
+    <title lang="zh">上午剧场:康熙王朝</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218040000 +0000" stop="20261218045800 +0000">
+    <title lang="zh">特别关注</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218045800 +0000" stop="20261218050200 +0000">
+    <title lang="zh">午间气象服务</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218050200 +0000" stop="20261218054700 +0000">
+    <title lang="zh">午茶剧场:伪装者(38)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218054700 +0000" stop="20261218063300 +0000">
+    <title lang="zh">午茶剧场:伪装者(39)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218063300 +0000" stop="20261218071900 +0000">
+    <title lang="zh">午茶剧场:伪装者(40)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218071900 +0000" stop="20261218080400 +0000">
+    <title lang="zh">午茶剧场:伪装者(41)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218080400 +0000" stop="20261218092500 +0000">
+    <title lang="zh">午茶剧场:伪装者(42)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218092500 +0000" stop="20261218103000 +0000">
+    <title lang="zh">养生堂</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218103000 +0000" stop="20261218105400 +0000">
+    <title lang="zh">北京新闻</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218105400 +0000" stop="20261218110000 +0000">
+    <title lang="zh">北京天气预报</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218110000 +0000" stop="20261218113200 +0000">
+    <title lang="zh">转播央视新闻联播</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218113200 +0000" stop="20261218122000 +0000">
+    <title lang="zh">品质剧场:伟大的长征(22)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218122000 +0000" stop="20261218131000 +0000">
+    <title lang="zh">北京厂开玩</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218131000 +0000" stop="20261218145700 +0000">
+    <title lang="zh">大先生5</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218145700 +0000" stop="20261218153500 +0000">
+    <title lang="zh">食养中国</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="北京卫视" start="20261218153500 +0000" stop="20261219000000 +0000">
+    <title lang="zh">红星剧场:伟大的长征</title>
+    <desc />
+    <date>2026-12-18</date>
   </programme>
 <channel id="东方卫视">
     <display-name lang="China">东方卫视</display-name>
@@ -12605,10 +12771,260 @@
     <desc />
     <date>2026-12-17</date>
   </programme>
-  <programme channel="东方卫视" start="20261217153200 +0000" stop="20261218000000 +0000">
+  <programme channel="东方卫视" start="20261217153200 +0000" stop="20261217154900 +0000">
     <title lang="zh">锦绣未央(45)</title>
     <desc />
     <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217154900 +0000" stop="20261217162400 +0000">
+    <title lang="zh">电视连续剧：《美人心计》（1）</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217162400 +0000" stop="20261217170700 +0000">
+    <title lang="zh">美人心计(2)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217170700 +0000" stop="20261217171000 +0000">
+    <title lang="zh">明日精彩看点</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217171000 +0000" stop="20261217175300 +0000">
+    <title lang="zh">美人心计(3)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217175300 +0000" stop="20261217183500 +0000">
+    <title lang="zh">美人心计(4)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217183500 +0000" stop="20261217183800 +0000">
+    <title lang="zh">明日精彩看点</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217183800 +0000" stop="20261217192100 +0000">
+    <title lang="zh">美人心计(5)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217192100 +0000" stop="20261217200300 +0000">
+    <title lang="zh">美人心计(6)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217200300 +0000" stop="20261217200700 +0000">
+    <title lang="zh">明日精彩看点</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217200700 +0000" stop="20261217205000 +0000">
+    <title lang="zh">美人心计(7)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217205000 +0000" stop="20261217213300 +0000">
+    <title lang="zh">美人心计(8)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217213300 +0000" stop="20261217221700 +0000">
+    <title lang="zh">美人心计(9)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217221700 +0000" stop="20261217224700 +0000">
+    <title lang="zh">美人心计(10)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217224700 +0000" stop="20261217225100 +0000">
+    <title lang="zh">探宝上博因AI而生第二季(11)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217225100 +0000" stop="20261217230000 +0000">
+    <title lang="zh">国宝时刻第二季(2):大禾方鼎</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217230000 +0000" stop="20261217230100 +0000">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261217230100 +0000" stop="20261218000000 +0000">
+    <title lang="zh">看东方</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218005900 +0000" stop="20261218010200 +0000">
+    <title lang="zh">天气预报</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218010200 +0000" stop="20261218013900 +0000">
+    <title lang="zh">悬崖(21)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218013900 +0000" stop="20261218022400 +0000">
+    <title lang="zh">悬崖(22)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218022400 +0000" stop="20261218031000 +0000">
+    <title lang="zh">悬崖(23)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218031000 +0000" stop="20261218040000 +0000">
+    <title lang="zh">悬崖</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218040000 +0000" stop="20261218042600 +0000">
+    <title lang="zh">午间30分</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218042600 +0000" stop="20261218043000 +0000">
+    <title lang="zh">天气预报</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218043000 +0000" stop="20261218044200 +0000">
+    <title lang="zh">ShanghaiEye(478)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218044200 +0000" stop="20261218052500 +0000">
+    <title lang="zh">早春晴朗(7)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218052500 +0000" stop="20261218060800 +0000">
+    <title lang="zh">早春晴朗(8)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218060800 +0000" stop="20261218065200 +0000">
+    <title lang="zh">早春晴朗(9)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218065200 +0000" stop="20261218073900 +0000">
+    <title lang="zh">早春晴朗(10)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218073900 +0000" stop="20261218082500 +0000">
+    <title lang="zh">早春晴朗(11)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218082500 +0000" stop="20261218090000 +0000">
+    <title lang="zh">早春晴朗精编(12)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218090000 +0000" stop="20261218092600 +0000">
+    <title lang="zh">东方新娱乐</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218092600 +0000" stop="20261218095100 +0000">
+    <title lang="zh">名医话养生(71)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218095100 +0000" stop="20261218100000 +0000">
+    <title lang="zh">国宝时刻第二季(3):睡虎地秦简</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218100000 +0000" stop="20261218105700 +0000">
+    <title lang="zh">东方新闻</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218105700 +0000" stop="20261218110000 +0000">
+    <title lang="zh">天气预报</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218110000 +0000" stop="20261218113200 +0000">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218113200 +0000" stop="20261218121400 +0000">
+    <title lang="zh">兰香如故(26)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218121400 +0000" stop="20261218122100 +0000">
+    <title lang="zh">明日精彩看点</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218122100 +0000" stop="20261218130800 +0000">
+    <title lang="zh">东方看大剧</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218130800 +0000" stop="20261218132000 +0000">
+    <title lang="zh">新51号兵站(3)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218132000 +0000" stop="20261218135900 +0000">
+    <title lang="zh">今晚</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218135900 +0000" stop="20261218140000 +0000">
+    <title lang="zh">天气预报</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218140000 +0000" stop="20261218142800 +0000">
+    <title lang="zh">爱上海</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218142800 +0000" stop="20261218144600 +0000">
+    <title lang="zh">罪案痕迹(13)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218144600 +0000" stop="20261218150100 +0000">
+    <title lang="zh">罪案痕迹(14)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218150100 +0000" stop="20261218151600 +0000">
+    <title lang="zh">罪案痕迹(15)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218151600 +0000" stop="20261218153200 +0000">
+    <title lang="zh">罪案痕迹(16)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218153200 +0000" stop="20261218154600 +0000">
+    <title lang="zh">罪案痕迹(17)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="东方卫视" start="20261218154600 +0000" stop="20261219000000 +0000">
+    <title lang="zh">罪案痕迹(18)</title>
+    <desc />
+    <date>2026-12-18</date>
   </programme>
 <channel id="广东卫视">
     <display-name lang="China">广东卫视</display-name>
@@ -12709,10 +13125,170 @@
     <desc />
     <date>2026-12-17</date>
   </programme>
-  <programme channel="广东卫视" start="20261217150800 +0000" stop="20261218000000 +0000">
+  <programme channel="广东卫视" start="20261217150800 +0000" stop="20261217154500 +0000">
     <title lang="zh">晚间剧场</title>
     <desc />
     <date>2026-12-17</date>
+  </programme>
+  <programme channel="广东卫视" start="20261217154500 +0000" stop="20261217171600 +0000">
+    <title lang="zh">正义之战</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="广东卫视" start="20261217171600 +0000" stop="20261217175400 +0000">
+    <title lang="zh">你会怎么做(重播)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="广东卫视" start="20261217175400 +0000" stop="20261217202800 +0000">
+    <title lang="zh">纪录片</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="广东卫视" start="20261217202800 +0000" stop="20261217204600 +0000">
+    <title lang="zh">纪录片</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="广东卫视" start="20261217204600 +0000" stop="20261217213000 +0000">
+    <title lang="zh">纪录片</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="广东卫视" start="20261217213000 +0000" stop="20261217220400 +0000">
+    <title lang="zh">纪录片</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="广东卫视" start="20261217220400 +0000" stop="20261217225700 +0000">
+    <title lang="zh">粤港澳大湾区</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="广东卫视" start="20261217225700 +0000" stop="20261217230000 +0000">
+    <title lang="zh">广东天气预报</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="广东卫视" start="20261217230000 +0000" stop="20261217232900 +0000">
+    <title lang="zh">广东新闻联播</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="广东卫视" start="20261217232900 +0000" stop="20261218000000 +0000">
+    <title lang="zh">动画片剧场</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218004000 +0000" stop="20261218011400 +0000">
+    <title lang="zh">上午剧场:手枪队(18)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218011400 +0000" stop="20261218015600 +0000">
+    <title lang="zh">上午剧场:手枪队(19)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218015600 +0000" stop="20261218022300 +0000">
+    <title lang="zh">上午剧场:手枪队(20)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218022300 +0000" stop="20261218031400 +0000">
+    <title lang="zh">上午剧场:手枪队(21)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218031400 +0000" stop="20261218040400 +0000">
+    <title lang="zh">上午剧场:手枪队(22)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218040400 +0000" stop="20261218044000 +0000">
+    <title lang="zh">上午剧场:手枪队(23)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218044000 +0000" stop="20261218062400 +0000">
+    <title lang="zh">老广的味道</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218062400 +0000" stop="20261218071000 +0000">
+    <title lang="zh">下午茶剧场</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218071000 +0000" stop="20261218075600 +0000">
+    <title lang="zh">下午茶剧场</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218075600 +0000" stop="20261218084200 +0000">
+    <title lang="zh">下午茶剧场</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218084200 +0000" stop="20261218094200 +0000">
+    <title lang="zh">下午茶剧场</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218094200 +0000" stop="20261218103000 +0000">
+    <title lang="zh">下午茶剧场</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218103000 +0000" stop="20261218105500 +0000">
+    <title lang="zh">广东新闻联播</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218105500 +0000" stop="20261218110000 +0000">
+    <title lang="zh">广东天气预报</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218110000 +0000" stop="20261218113300 +0000">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218113300 +0000" stop="20261218122400 +0000">
+    <title lang="zh">活力剧场:交锋(31)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218122400 +0000" stop="20261218132000 +0000">
+    <title lang="zh">活力剧场:交锋(32)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218132000 +0000" stop="20261218134300 +0000">
+    <title lang="zh">晚间新闻</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218134300 +0000" stop="20261218142500 +0000">
+    <title lang="zh">广交天下</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218142500 +0000" stop="20261218145000 +0000">
+    <title lang="zh">午夜剧场</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218145000 +0000" stop="20261218155000 +0000">
+    <title lang="zh">午夜剧场</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="广东卫视" start="20261218155000 +0000" stop="20261219000000 +0000">
+    <title lang="zh">活力影院</title>
+    <desc />
+    <date>2026-12-18</date>
   </programme>
 <channel id="浙江卫视">
     <display-name lang="China">浙江卫视</display-name>
@@ -12843,10 +13419,195 @@
     <desc />
     <date>2026-12-17</date>
   </programme>
-  <programme channel="浙江卫视" start="20261217152800 +0000" stop="20261218000000 +0000">
+  <programme channel="浙江卫视" start="20261217152800 +0000" stop="20261217153000 +0000">
     <title lang="zh">周播剧场</title>
     <desc />
     <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261217153000 +0000" stop="20261217153200 +0000">
+    <title lang="zh">串联7</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261217153200 +0000" stop="20261217153300 +0000">
+    <title lang="zh">周游记(261205 第4季第2期)01先导片</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261217153300 +0000" stop="20261217162300 +0000">
+    <title lang="zh">周游记(261205 第4季第2期)02正片</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261217162300 +0000" stop="20261217185600 +0000">
+    <title lang="zh">美好的星城</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261217185600 +0000" stop="20261217190100 +0000">
+    <title lang="zh">今日聚焦</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261217190100 +0000" stop="20261217193000 +0000">
+    <title lang="zh">新闻深一度</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261217193000 +0000" stop="20261217195300 +0000">
+    <title lang="zh">纪录片</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261217195300 +0000" stop="20261217202100 +0000">
+    <title lang="zh">预见2050</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261217202100 +0000" stop="20261217210200 +0000">
+    <title lang="zh">西湖</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261217210200 +0000" stop="20261217215400 +0000">
+    <title lang="zh">中国梦纪录片展播</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261217215400 +0000" stop="20261217222700 +0000">
+    <title lang="zh">一本书一座城第二季</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261217222700 +0000" stop="20261217223200 +0000">
+    <title lang="zh">今日聚焦</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261217223200 +0000" stop="20261217230000 +0000">
+    <title lang="zh">新闻深一度</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261217230000 +0000" stop="20261217232600 +0000">
+    <title lang="zh">浙江新闻联播</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261217232600 +0000" stop="20261217235000 +0000">
+    <title lang="zh">纪录片</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261217235000 +0000" stop="20261218000000 +0000">
+    <title lang="zh">动画片剧场</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218010100 +0000" stop="20261218012100 +0000">
+    <title lang="zh">风味人间</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218012100 +0000" stop="20261218020300 +0000">
+    <title lang="zh">经典剧场:庆余年2(30)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218020300 +0000" stop="20261218023900 +0000">
+    <title lang="zh">经典剧场:庆余年2(31)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218023900 +0000" stop="20261218032100 +0000">
+    <title lang="zh">经典剧场:庆余年2(32)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218032100 +0000" stop="20261218040000 +0000">
+    <title lang="zh">经典剧场:庆余年2(33)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218040000 +0000" stop="20261218042900 +0000">
+    <title lang="zh">正午播报</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218042900 +0000" stop="20261218051700 +0000">
+    <title lang="zh">百姓剧场:红蔷薇(29)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218051700 +0000" stop="20261218060400 +0000">
+    <title lang="zh">百姓剧场:红蔷薇(30)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218060400 +0000" stop="20261218065200 +0000">
+    <title lang="zh">百姓剧场:红蔷薇(31)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218065200 +0000" stop="20261218074600 +0000">
+    <title lang="zh">百姓剧场:红蔷薇(32)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218074600 +0000" stop="20261218085800 +0000">
+    <title lang="zh">百姓剧场:红蔷薇(33)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218085800 +0000" stop="20261218095700 +0000">
+    <title lang="zh">百姓剧场:红蔷薇(34)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218095700 +0000" stop="20261218100000 +0000">
+    <title lang="zh">浙江海洋预报</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218100000 +0000" stop="20261218103000 +0000">
+    <title lang="zh">新闻深一度</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218103000 +0000" stop="20261218105500 +0000">
+    <title lang="zh">浙江新闻联播</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218105500 +0000" stop="20261218110000 +0000">
+    <title lang="zh">浙江天气预报</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218110000 +0000" stop="20261218113200 +0000">
+    <title lang="zh">转播中央电视台新闻联播</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218113200 +0000" stop="20261218121900 +0000">
+    <title lang="zh">中国蓝剧场:玉簟秋(31)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218121900 +0000" stop="20261218133000 +0000">
+    <title lang="zh">中国蓝剧场:玉簟秋(32)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218133000 +0000" stop="20261218152400 +0000">
+    <title lang="zh">天赐的声音</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="浙江卫视" start="20261218152400 +0000" stop="20261219000000 +0000">
+    <title lang="zh">重播天赐的声音</title>
+    <desc />
+    <date>2026-12-18</date>
   </programme>
 <channel id="江苏卫视">
     <display-name lang="China">江苏卫视</display-name>
@@ -12937,10 +13698,160 @@
     <desc />
     <date>2026-12-17</date>
   </programme>
-  <programme channel="江苏卫视" start="20261217152000 +0000" stop="20261218000000 +0000">
+  <programme channel="江苏卫视" start="20261217152000 +0000" stop="20261217160000 +0000">
     <title lang="zh">晚间剧场</title>
     <desc />
     <date>2026-12-17</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261217160000 +0000" stop="20261217170000 +0000">
+    <title lang="zh">阳光姐妹淘</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261217170000 +0000" stop="20261217174800 +0000">
+    <title lang="zh">纪录片</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261217174800 +0000" stop="20261217183700 +0000">
+    <title lang="zh">纪录片</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261217183700 +0000" stop="20261217192600 +0000">
+    <title lang="zh">纪录片</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261217192600 +0000" stop="20261217201600 +0000">
+    <title lang="zh">纪录片</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261217201600 +0000" stop="20261217210500 +0000">
+    <title lang="zh">纪录片</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261217210500 +0000" stop="20261217215400 +0000">
+    <title lang="zh">纪录片</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261217215400 +0000" stop="20261217222100 +0000">
+    <title lang="zh">万家灯火</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261217222100 +0000" stop="20261217230000 +0000">
+    <title lang="zh">纪录片:老广的味道</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261217230000 +0000" stop="20261218000000 +0000">
+    <title lang="zh">江苏新时空</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218000700 +0000" stop="20261218005300 +0000">
+    <title lang="zh">我爱古诗词</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218005300 +0000" stop="20261218014100 +0000">
+    <title lang="zh">上午剧场:战旗如画</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218014100 +0000" stop="20261218015900 +0000">
+    <title lang="zh">上午剧场:战旗如画</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218015900 +0000" stop="20261218022900 +0000">
+    <title lang="zh">银荔大剧秀</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218022900 +0000" stop="20261218031300 +0000">
+    <title lang="zh">上午剧场:战旗如画</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218031300 +0000" stop="20261218040000 +0000">
+    <title lang="zh">上午剧场:战旗如画</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218040000 +0000" stop="20261218043400 +0000">
+    <title lang="zh">正午江苏</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218043400 +0000" stop="20261218062000 +0000">
+    <title lang="zh">非诚勿扰(重播)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218062000 +0000" stop="20261218082200 +0000">
+    <title lang="zh">新相亲大会</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218082200 +0000" stop="20261218090400 +0000">
+    <title lang="zh">下午剧场:孤舟</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218090400 +0000" stop="20261218100000 +0000">
+    <title lang="zh">下午剧场:孤舟</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218100000 +0000" stop="20261218103000 +0000">
+    <title lang="zh">新闻眼</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218103000 +0000" stop="20261218105200 +0000">
+    <title lang="zh">江苏新时空</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218105200 +0000" stop="20261218110000 +0000">
+    <title lang="zh">时空气象站</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218110000 +0000" stop="20261218113100 +0000">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218113100 +0000" stop="20261218124000 +0000">
+    <title lang="zh">幸福剧场:此刻的生活(7)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218124000 +0000" stop="20261218141000 +0000">
+    <title lang="zh">打歌2026·X舞台</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218141000 +0000" stop="20261218150000 +0000">
+    <title lang="zh">音乐缘计划2</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218150000 +0000" stop="20261218151700 +0000">
+    <title lang="zh">晚间新闻</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="江苏卫视" start="20261218151700 +0000" stop="20261219000000 +0000">
+    <title lang="zh">非来不可</title>
+    <desc />
+    <date>2026-12-18</date>
   </programme>
 <channel id="湖南卫视">
     <display-name lang="China">湖南卫视</display-name>
@@ -13076,10 +13987,165 @@
     <desc />
     <date>2026-12-17</date>
   </programme>
-  <programme channel="湖南卫视" start="20261217155000 +0000" stop="20261218000000 +0000">
+  <programme channel="湖南卫视" start="20261217155000 +0000" stop="20261217173000 +0000">
     <title lang="zh">声生不息·天涯共此时</title>
     <desc />
     <date>2026-12-17</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261217173000 +0000" stop="20261217200000 +0000">
+    <title lang="zh">新闻大求真</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261217200000 +0000" stop="20261217220000 +0000">
+    <title lang="zh">中国官箴</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261217220000 +0000" stop="20261217223000 +0000">
+    <title lang="zh">新闻大求真</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261217223000 +0000" stop="20261217225500 +0000">
+    <title lang="zh">马王堆·岁月不朽</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261217225500 +0000" stop="20261217230000 +0000">
+    <title lang="zh">国宝时刻2</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261217230000 +0000" stop="20261217230100 +0000">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261217230100 +0000" stop="20261217233000 +0000">
+    <title lang="zh">湖南新闻联播</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261217233000 +0000" stop="20261218000000 +0000">
+    <title lang="zh">家和万事兴之花好月圆(17)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218000000 +0000" stop="20261218000800 +0000">
+    <title lang="zh">啦咘啦哆警长大战羚羚羊2(13)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218000800 +0000" stop="20261218001600 +0000">
+    <title lang="zh">啦咘啦哆警长大战羚羚羊2(14)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218001600 +0000" stop="20261218002400 +0000">
+    <title lang="zh">啦咘啦哆警长大战羚羚羊2(15)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218002400 +0000" stop="20261218003200 +0000">
+    <title lang="zh">啦咘啦哆警长大战羚羚羊2(16)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218003200 +0000" stop="20261218004000 +0000">
+    <title lang="zh">啦咘啦哆警长大战羚羚羊2(17)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218004000 +0000" stop="20261218013200 +0000">
+    <title lang="zh">家和万事兴之花好月圆(18)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218013200 +0000" stop="20261218022500 +0000">
+    <title lang="zh">家和万事兴之花好月圆(19)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218022500 +0000" stop="20261218031700 +0000">
+    <title lang="zh">家和万事兴之花好月圆(20)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218031700 +0000" stop="20261218041000 +0000">
+    <title lang="zh">家和万事兴之花好月圆(21)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218041000 +0000" stop="20261218043000 +0000">
+    <title lang="zh">午间新闻</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218043000 +0000" stop="20261218043500 +0000">
+    <title lang="zh">卫视气象站</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218043500 +0000" stop="20261218053300 +0000">
+    <title lang="zh">家和万事兴之花好月圆(22)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218053300 +0000" stop="20261218063100 +0000">
+    <title lang="zh">家和万事兴之花好月圆(23)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218063100 +0000" stop="20261218073000 +0000">
+    <title lang="zh">家和万事兴之花好月圆(24)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218073000 +0000" stop="20261218095500 +0000">
+    <title lang="zh">千金女贼(大结局)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218095500 +0000" stop="20261218100000 +0000">
+    <title lang="zh">国宝时刻2(3)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218100000 +0000" stop="20261218103000 +0000">
+    <title lang="zh">新闻大求真</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218103000 +0000" stop="20261218110000 +0000">
+    <title lang="zh">湖南新闻联播</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218110000 +0000" stop="20261218113000 +0000">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218113000 +0000" stop="20261218121000 +0000">
+    <title lang="zh">流动未来(1)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218121000 +0000" stop="20261218140000 +0000">
+    <title lang="zh">声生不息·天涯共此时(5)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218140000 +0000" stop="20261218155000 +0000">
+    <title lang="zh">先出发再说(3)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="湖南卫视" start="20261218155000 +0000" stop="20261219000000 +0000">
+    <title lang="zh">声生不息·天涯共此时</title>
+    <desc />
+    <date>2026-12-18</date>
   </programme>
 <channel id="四川卫视">
     <display-name lang="China">四川卫视</display-name>
@@ -13205,10 +14271,190 @@
     <desc />
     <date>2026-12-17</date>
   </programme>
-  <programme channel="四川卫视" start="20261217155000 +0000" stop="20261218000000 +0000">
+  <programme channel="四川卫视" start="20261217155000 +0000" stop="20261217155600 +0000">
     <title lang="zh">黄河文化大会(2)</title>
     <desc />
     <date>2026-12-17</date>
+  </programme>
+  <programme channel="四川卫视" start="20261217155600 +0000" stop="20261217164400 +0000">
+    <title lang="zh">黄河文化大会</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="四川卫视" start="20261217164400 +0000" stop="20261217171500 +0000">
+    <title lang="zh">沸腾吧火锅2</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="四川卫视" start="20261217171500 +0000" stop="20261217174600 +0000">
+    <title lang="zh">川菜开放日</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="四川卫视" start="20261217174600 +0000" stop="20261217192800 +0000">
+    <title lang="zh">我推的歌</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="四川卫视" start="20261217192800 +0000" stop="20261217201500 +0000">
+    <title lang="zh">神枪(15)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="四川卫视" start="20261217201500 +0000" stop="20261217210300 +0000">
+    <title lang="zh">神枪(16)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="四川卫视" start="20261217210300 +0000" stop="20261217215900 +0000">
+    <title lang="zh">午夜蝴蝶(16)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="四川卫视" start="20261217215900 +0000" stop="20261217230000 +0000">
+    <title lang="zh">午夜蝴蝶(17)</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="四川卫视" start="20261217230000 +0000" stop="20261217230100 +0000">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="四川卫视" start="20261217230100 +0000" stop="20261217233000 +0000">
+    <title lang="zh">早安四川</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="四川卫视" start="20261217233000 +0000" stop="20261218000000 +0000">
+    <title lang="zh">早间气象</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218001000 +0000" stop="20261218002000 +0000">
+    <title lang="zh">天才小鲁班(10)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218002000 +0000" stop="20261218003000 +0000">
+    <title lang="zh">天才小鲁班(11)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218003000 +0000" stop="20261218004000 +0000">
+    <title lang="zh">天才小鲁班(12)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218004000 +0000" stop="20261218013200 +0000">
+    <title lang="zh">武松(37)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218013200 +0000" stop="20261218022500 +0000">
+    <title lang="zh">武松(38)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218022500 +0000" stop="20261218031700 +0000">
+    <title lang="zh">武松(39)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218031700 +0000" stop="20261218041000 +0000">
+    <title lang="zh">武松(40)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218041000 +0000" stop="20261218042000 +0000">
+    <title lang="zh">午间气象播报</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218042000 +0000" stop="20261218051600 +0000">
+    <title lang="zh">武松(41)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218051600 +0000" stop="20261218061300 +0000">
+    <title lang="zh">武松(42)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218061300 +0000" stop="20261218071000 +0000">
+    <title lang="zh">武松(43)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218071000 +0000" stop="20261218080600 +0000">
+    <title lang="zh">武松(44)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218080600 +0000" stop="20261218090300 +0000">
+    <title lang="zh">武松(45)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218090300 +0000" stop="20261218100000 +0000">
+    <title lang="zh">武松(46)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218100000 +0000" stop="20261218103000 +0000">
+    <title lang="zh">四川超安逸</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218103000 +0000" stop="20261218105500 +0000">
+    <title lang="zh">四川新闻联播</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218105500 +0000" stop="20261218110000 +0000">
+    <title lang="zh">四川省城市天气预报</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218110000 +0000" stop="20261218113500 +0000">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218113500 +0000" stop="20261218122200 +0000">
+    <title lang="zh">伟大的长征(20)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218122200 +0000" stop="20261218131000 +0000">
+    <title lang="zh">伟大的长征(21)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218131000 +0000" stop="20261218140000 +0000">
+    <title lang="zh">成长吧!大熊猫2026(35)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218140000 +0000" stop="20261218143000 +0000">
+    <title lang="zh">四川新闻联播</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218143000 +0000" stop="20261218151000 +0000">
+    <title lang="zh">秋蝉(45)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218151000 +0000" stop="20261218155000 +0000">
+    <title lang="zh">秋蝉(46)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="四川卫视" start="20261218155000 +0000" stop="20261219000000 +0000">
+    <title lang="zh">黄河文化大会(3)</title>
+    <desc />
+    <date>2026-12-18</date>
   </programme>
 <channel id="凤凰中文台">
     <display-name lang="Hong Kong">凤凰中文台</display-name>
